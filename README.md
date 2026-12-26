@@ -1,6 +1,34 @@
-# win10-hdd-optimizer
+<p align="center">
+  <img src="docs/brand/win10-hdd-optimizer_logo_512.png" alt="The win10-hdd-optimizer logo: a striped hard drive whose spindle is an eye" width="140">
+</p>
 
-A PowerShell script that speeds up a **Windows 10** PC running on a mechanical hard drive: it removes preinstalled apps, cuts telemetry and turns off services that keep the disk busy.
+<h1 align="center">win10-hdd-optimizer</h1>
+
+<p align="center">
+  <b>Windows 10, faster on a mechanical hard drive.</b><br>
+  One PowerShell script that removes preinstalled apps, cuts telemetry<br>
+  and turns off the services that keep the disk busy.
+</p>
+
+<p align="center">
+  <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/github/license/CrisLottz/win10-hdd-optimizer?label=license&style=flat-square&color=8C1D33"></a>
+  <img alt="tested on: Windows 10 Pro 22H2" src="https://img.shields.io/badge/tested%20on-Windows%2010%20Pro%2022H2-8C1D33?style=flat-square">
+  <a href="#usage"><img alt="preview first: -DryRun" src="https://img.shields.io/badge/preview%20first---DryRun-8C1D33?style=flat-square"></a>
+  <a href="#limits-of--revert"><img alt="undo: -Revert" src="https://img.shields.io/badge/undo---Revert-8C1D33?style=flat-square"></a>
+</p>
+
+<p align="center">
+  <a href="https://learn.microsoft.com/powershell/"><img alt="PowerShell" src="https://img.shields.io/badge/PowerShell-2A2E35?style=for-the-badge"></a>
+  <img alt="Batch" src="https://img.shields.io/badge/Batch-2A2E35?style=for-the-badge">
+  <img alt="Windows Registry" src="https://img.shields.io/badge/Windows%20Registry-2A2E35?style=for-the-badge">
+</p>
+
+<p align="center">
+  <a href="#what-it-does">What it does</a> ·
+  <a href="#what-it-does-not-do">What it doesn't do</a> ·
+  <a href="#usage">Usage</a> ·
+  <a href="#limits-of--revert">Limits of -Revert</a>
+</p>
 
 > **Tested scope:** Windows 10 Pro 22H2 on **one** machine (Dell Latitude 3480, 16 GB RAM, 5400 rpm HDD). It has not been tested on Windows Home, on other languages or on other hardware. The on-screen messages are in Spanish.
 >
