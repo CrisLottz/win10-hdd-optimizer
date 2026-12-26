@@ -89,6 +89,11 @@ In Edge, open `edge://settings/system` and turn off startup boost and background
 <table>
   <tr>
     <td width="33%" valign="top">
+      <a href="https://github.com/CrisLottz/wifi-recon-audit"><img src="https://raw.githubusercontent.com/CrisLottz/wifi-recon-audit/main/docs/brand/wifi-recon-audit_social_preview.jpg" alt="wifi-recon-audit"></a><br>
+      <a href="https://github.com/CrisLottz/wifi-recon-audit"><b>wifi-recon-audit</b></a><br>
+      See every device on your own Wi-Fi, and what it leaves open.
+    </td>
+    <td width="33%" valign="top">
       <a href="https://github.com/CrisLottz/wayfinder"><img src="https://raw.githubusercontent.com/CrisLottz/wayfinder/main/docs/brand/wayfinder_social_preview.jpg" alt="Wayfinder"></a><br>
       <a href="https://github.com/CrisLottz/wayfinder"><b>Wayfinder</b></a><br>
       A local voice agent for Windows: ask it where something is and it shows you.
@@ -97,11 +102,6 @@ In Edge, open `edge://settings/system` and turn off startup boost and background
       <a href="https://github.com/CrisLottz/herdr-dashboard"><img src="https://raw.githubusercontent.com/CrisLottz/herdr-dashboard/main/docs/brand/herdr-dashboard_social_preview.jpg" alt="herdr-dashboard"></a><br>
       <a href="https://github.com/CrisLottz/herdr-dashboard"><b>herdr-dashboard</b></a><br>
       A Herdr plugin: your agents, dev ports, worktrees and system stats, live.
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/CrisLottz/vaultscapes"><img src="https://raw.githubusercontent.com/CrisLottz/vaultscapes/main/docs/brand/vaultscapes_social_preview.jpg" alt="Vaultscapes"></a><br>
-      <a href="https://github.com/CrisLottz/vaultscapes"><b>Vaultscapes</b></a><br>
-      Your Obsidian vault as a galaxy, a brain or a synoptic chart.
     </td>
   </tr>
 </table>
