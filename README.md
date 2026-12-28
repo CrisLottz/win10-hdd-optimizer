@@ -27,7 +27,8 @@
   <a href="#what-it-does">What it does</a> ·
   <a href="#what-it-does-not-do">What it doesn't do</a> ·
   <a href="#usage">Usage</a> ·
-  <a href="#limits-of--revert">Limits of -Revert</a>
+  <a href="#limits-of--revert">Limits of -Revert</a> ·
+  <a href="CHANGELOG.md">Changelog</a>
 </p>
 
 > **Tested scope:** Windows 10 Pro 22H2 on **one** machine (Dell Latitude 3480, 16 GB RAM, 5400 rpm HDD). It has not been tested on Windows Home, on other languages or on other hardware. The on-screen messages are in Spanish.
