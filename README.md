@@ -100,9 +100,9 @@ In Edge, open `edge://settings/system` and turn off startup boost and background
       A local voice agent for Windows: ask it where something is and it shows you.
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/CrisLottz/herdr-dashboard"><img src="https://raw.githubusercontent.com/CrisLottz/herdr-dashboard/main/docs/brand/herdr-dashboard_social_preview.jpg" alt="herdr-dashboard"></a><br>
-      <a href="https://github.com/CrisLottz/herdr-dashboard"><b>herdr-dashboard</b></a><br>
-      A Herdr plugin: your agents, dev ports, worktrees and system stats, live.
+      <a href="https://github.com/CrisLottz/aria2-linkhook"><img src="https://raw.githubusercontent.com/CrisLottz/aria2-linkhook/main/docs/brand/aria2-linkhook_social_preview.jpg" alt="aria2-linkhook"></a><br>
+      <a href="https://github.com/CrisLottz/aria2-linkhook"><b>aria2-linkhook</b></a><br>
+      Paste a link to a download page in aria2 and get the real file.
     </td>
   </tr>
 </table>
